@@ -1,0 +1,12 @@
+/* Apply the shared page background and script-style font. */
+body {
+    background-color: #f0f0f0;
+    font-family: "Brush Script MT", cursive;
+}
+
+/* Center the main heading and add space above it. */
+h1 {
+    color: #d4a373;
+    text-align: center;
+    margin-top: 50px;
+}
